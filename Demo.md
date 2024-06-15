@@ -24,4 +24,4 @@ For a more interactive demonstration, you can watch the Typewriter.nvim demo on 
 
 By watching the demo, you'll get a comprehensive understanding of how Typewriter.nvim enhances your Neovim experience. Whether you're a writer looking for a distraction-free environment or a coder seeking to improve focus, Typewriter.nvim can help you achieve a more productive workflow.
 
-Feel free to try it out and see the difference it makes! Happy typing!
+Feel free to try it out and see the difference it makes!
