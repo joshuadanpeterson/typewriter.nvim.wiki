@@ -58,4 +58,4 @@ In this example:
 - Pressing `<Leader>td` will disable typewriter mode.
 - Pressing `<Leader>tt` will toggle typewriter mode on and off.
 
-By using the API and commands provided by Typewriter.nvim, you can customize and control your writing environment to suit your preferences. Happy typing!
+By using the API and commands provided by Typewriter.nvim, you can customize and control your writing environment to suit your preferences.
