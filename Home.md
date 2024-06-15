@@ -1,6 +1,6 @@
 ### Overview of Typewriter.nvim
 
-Welcome to **Typewriter.nvim**, a Neovim plugin designed to emulate the classic typewriter experience. This plugin keeps your cursor centered on the screen as you type or navigate, ensuring a focused and distraction-free writing environment. Whether you're a writer, programmer, or anyone who spends a significant amount of time working with text, Typewriter.nvim can help enhance your productivity and concentration.
+Welcome to **[Typewriter.nvim](https://github.com/joshuadanpeterson/typewriter.nvim)**, a Neovim plugin designed to emulate the classic typewriter experience. This plugin keeps your cursor centered on the screen as you type or navigate, ensuring a focused and distraction-free writing environment. Whether you're a writer, programmer, or anyone who spends a significant amount of time working with text, Typewriter.nvim can help enhance your productivity and concentration.
 
 Typewriter.nvim is particularly useful for those who enjoy a minimalist setup and prefer to keep their workspace clean and uncluttered. By centering the cursor, the plugin eliminates the need for constant scrolling, allowing you to immerse yourself fully in your writing or coding tasks. This feature is especially beneficial for long-form writing or coding sessions where maintaining focus is crucial.
 
