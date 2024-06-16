@@ -1,4 +1,4 @@
-### Demo
+### Typewriter Mode and Center Code Block Demo
 
 To see Typewriter.nvim in action, check out our demo below. The demo showcases how the plugin keeps the cursor centered on the screen, enhancing your writing and coding experience by maintaining focus and reducing distractions.
 
@@ -8,7 +8,15 @@ For a more interactive demonstration, you can watch the Typewriter.nvim demo on 
 
 [Watch the Typewriter.nvim Demo on Asciinema](https://asciinema.org/a/663886)
 
-### What You Will See in the Demo:
+Additionally, the Center Code Block feature demo highlights how the `:TWCenter` command centers the view around the current code block or function, leveraging Tree-sitter for intelligent code block detection.
+
+![Center Code Block Demo](https://github.com/joshuadanpeterson/typewriter.nvim/blob/main/demos/twcenter_demo.gif)
+
+For a detailed video demonstration, check out the Center Code Block demo on Asciinema.
+
+[Watch the Center Code Block Demo on Asciinema](https://asciinema.org/a/CkTcubDLXefrTJsEvkJJR6eze)
+
+### What You Will See in the Demos:
 
 1. **Enabling Typewriter Mode**:
    - The cursor will be centered on the screen, creating a typewriter-like experience where your text stays in the middle as you type.
@@ -22,6 +30,10 @@ For a more interactive demonstration, you can watch the Typewriter.nvim demo on 
 4. **Toggling Typewriter Mode**:
    - See how easy it is to switch between enabling and disabling typewriter mode with a simple command, adapting quickly to different writing or coding scenarios.
 
-By watching the demo, you'll get a comprehensive understanding of how Typewriter.nvim enhances your Neovim experience. Whether you're a writer looking for a distraction-free environment or a coder seeking to improve focus, Typewriter.nvim can help you achieve a more productive workflow.
+5. **Using Center Code Block**:
+   - The demo illustrates how the `:TWCenter` command centers the view around significant code blocks, such as functions, loops, and classes.
+   - See how Tree-sitter is used to intelligently detect the current code block and center it on the screen, enhancing readability and focus.
+
+By watching the demos, you'll get a comprehensive understanding of how Typewriter.nvim and the Center Code Block feature enhance your Neovim experience. Whether you're a writer looking for a distraction-free environment or a coder seeking to improve focus, Typewriter.nvim can help you achieve a more productive workflow.
 
 Feel free to try it out and see the difference it makes!
