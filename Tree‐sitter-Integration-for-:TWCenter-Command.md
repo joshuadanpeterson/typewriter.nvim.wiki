@@ -1,4 +1,4 @@
-The `:TWCenter` command in the Typewriter plugin leverages Tree-sitter for intelligent code block detection. Tree-sitter is a powerful parsing library that generates concrete syntax trees for programming languages, allowing precise navigation and manipulation of code structures.
+The `:TWCenter` command in the Typewriter plugin leverages [Tree-sitter](https://tree-sitter.github.io/tree-sitter/) for intelligent code block detection. Tree-sitter is a powerful parsing library that generates concrete syntax trees for programming languages, allowing precise navigation and manipulation of code structures.
 
 #### Configuration File
 
