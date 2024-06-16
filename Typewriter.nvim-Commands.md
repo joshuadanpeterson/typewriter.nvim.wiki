@@ -26,7 +26,7 @@ The `:TWToggle` command toggles the typewriter mode on and off. If the mode is c
 :TWToggle
 ```
 
-### `:TWCenter`
+#### `:TWCenter`
 
 The `:TWCenter` command centers the view around the current code block or function using Tree-sitter. This helps in focusing on the context of the code you are working on by placing the active code block at the center of the screen.
 
