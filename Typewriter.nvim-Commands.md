@@ -104,7 +104,3 @@ In this example:
 * Pressing `<Leader>tB` will move the bottom of the current code block to the bottom of the screen.
 
 By integrating these commands into your workflow, you can easily control when to use the typewriter mode and how to view your code blocks. Whether you're writing long-form content or coding, these commands help you maintain a focused and distraction-free environment while providing flexible ways to navigate and view your code structure.
-
----
-
-This revised wiki page now includes information about the TWTop and TWBottom commands, their functionality, and example key mappings for all the commands provided by Typewriter.nvim.
