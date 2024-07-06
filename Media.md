@@ -1,5 +1,3 @@
-### Wiki Article: Typewriter.nvim Updates
-
 #### 1: Introducing typewriter.nvim
 In this [Reddit post](https://www.reddit.com/r/neovim/comments/1dg8myh/introducing_typewriternvim_a_neovim_plugin_that/), I discuss the initial release of typewriter.nvim, a Neovim plugin that keeps the cursor centered on the screen for a focused writing experience. The plugin integrates seamlessly with ZenMode and True Zen, making it perfect for distraction-free writing. Inspired by stay-centered.nvim and other tools, typewriter.nvim is easy to install and control with commands like `:TWEnable` and `:TWDisable`.
 
