@@ -1,5 +1,3 @@
-# Typewriter.nvim API
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Core Functions](#core-functions)
