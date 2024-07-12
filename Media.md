@@ -15,8 +15,8 @@ require('typewriter').setup({
   -- other options...
 })
 ```
-#### 4: Dotfyle: This Week In Neovim: 6/18/2024
-mini.diff for hunk management, mini-git for git management, and mini.nvim version release, Neovim used on WWDC, neorg-telescope
+#### 4: Dotfyle: This Week In Neovim: 6/18/2024 mini.diff for hunk management, mini-git for git management, and mini.nvim version release, Neovim used on WWDC, neorg-telescope
+
 This is the first [outside media mention](https://dotfyle.com/this-week-in-neovim/74) of the plugin. Dotfyle's This Week In Neovim is a "weekly newsletter with updates from the Neovim ecosystem, including Neovim core and the plugin community."
 
 As always, typewriter.nvim continues to integrate seamlessly with ZenMode and True Zen, and uses Tree-sitter for intelligent code block detection across various programming languages.
