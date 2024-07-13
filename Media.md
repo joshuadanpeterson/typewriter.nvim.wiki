@@ -24,6 +24,6 @@ This is the first [outside media mention](https://dotfyle.com/this-week-in-neovi
 
 #### 5: "My neovim markdown setup in 2024" - Christian Arzu
 
-This [blog post](https://linkarzu.com/posts/neovim/markdown-setup-2024), and subsequent [YouTube video](https://www.youtube.com/watch?v=c0cuvzK1SDo&t=2004s), go over a developer's Neovim config outlining "the plugins, tips and tricks" they use for taking Markdown notes in Neovim. Typewriter gets a mention in the section on stay-centered.nvim, which is one of several plugins that inspired its creation.
+This [blog post](https://linkarzu.com/posts/neovim/markdown-setup-2024), and subsequent [YouTube video](https://www.youtube.com/watch?v=c0cuvzK1SDo&t=2004s), go over a developer's Neovim config, outlining "the plugins, tips and tricks" they use for taking Markdown notes in Neovim. Typewriter gets a mention in the section on stay-centered.nvim, which is one of several plugins that inspired its creation.
 
 For more details about the new features and future updates, check out the [GitHub Repo](https://github.com/joshuadanpeterson/typewriter.nvim) and join the discussion on Reddit.
